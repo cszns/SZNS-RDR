@@ -90,3 +90,16 @@ version, GPU driver and game settings.
 Any feedback is appreciated.
 
 [Return to README](README.md)
+
+## Samsung Galaxy S26 / Xclipse GPU compatibility
+
+Preliminary testing has shown encouraging performance on
+Xclipse hardware. However, black checkerboard rendering
+artefacts have been observed with the tested RADV driver
+configuration.
+
+GPU driver compatibility or GPU-specific rendering behaviour
+may be responsible. The exact cause has not yet been isolated.
+
+Snapdragon 8 Gen 3 remains the primary tested platform.
+Feedback from other devices and GPU configurations is welcomed.

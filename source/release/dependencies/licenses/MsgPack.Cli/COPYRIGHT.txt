@@ -1,0 +1,11 @@
+MessagePack for CLI (MsgPack.Cli), version 1.0.1
+
+Copyright 2010-2016 FUJIWARA, Yusuke, all rights reserved.
+
+Licensed under the Apache License, Version 2.0.
+
+Original project:
+https://github.com/msgpack/msgpack-cli
+
+Copyright and licence identification taken from the
+original NuGet package metadata.

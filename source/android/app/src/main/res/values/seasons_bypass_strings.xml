@@ -1,0 +1,5 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <string name="seasons_bypass_name">Seasons Peanuts Native - Bypass Detection</string>
+    <string name="seasons_bypass_description">Detects Lenovo bypass charging messages for the HUD. Does not retrieve window contents, capture the screen or store accessibility messages.</string>
+</resources>

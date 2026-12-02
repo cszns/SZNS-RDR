@@ -1,0 +1,28 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <style name="Theme.Seasons.Game" parent="android:Theme.DeviceDefault.NoActionBar.Fullscreen">
+        <item name="android:colorAccent">#75E1DF</item>
+        <item name="android:colorControlActivated">#75E1DF</item>
+        <item name="android:colorControlHighlight">#2675E1DF</item>
+        <item name="android:alertDialogTheme">@style/Theme.Seasons.Game.Dialog</item>
+    </style>
+    <!-- SEASONS RDR (H2): RestartScreen, the program restart's black screen: the game's theme with a black window from the first frame (also the preview window) -->
+    <style name="Theme.Seasons.Restart" parent="Theme.Seasons.Game">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowAnimationStyle">@null</item>
+    </style>
+    <style name="Theme.SznsRdr.Game" parent="Theme.Seasons.Game">
+        <item name="android:windowBackground">@android:color/black</item>
+        <item name="android:windowSplashScreenBackground">@android:color/black</item>
+    </style>
+    <style name="Theme.SznsRdr.Restart" parent="Theme.Seasons.Restart">
+        <item name="android:windowSplashScreenBackground">@android:color/black</item>
+    </style>
+    <style name="Theme.Seasons.Game.Dialog" parent="android:Theme.Material.Dialog.Alert">
+        <item name="android:colorAccent">#75E1DF</item>
+        <item name="android:colorControlActivated">#75E1DF</item>
+        <item name="android:colorBackground">#292C30</item>
+        <item name="android:textColorPrimary">#E8EAED</item>
+        <item name="android:textColorSecondary">#BFC3CA</item>
+    </style>
+</resources>

@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <!-- Dark mode: a warm night (roasted peel browns) with the same banana yellow -->
+    <color name="bn_bg">#FF101114</color>
+    <color name="bn_card">#FF1E2025</color>
+    <color name="bn_card_stroke">#FF343840</color>
+    <color name="bn_tint">#FF292C30</color>
+    <color name="bn_banana">#FF75E1DF</color>
+    <color name="bn_banana_deep">#FF329C9E</color>
+    <color name="bn_on_banana">#FF101114</color>
+    <color name="bn_text">#FFF3F4F6</color>
+    <color name="bn_text_2">#FFA4A8B0</color>
+    <color name="bn_accent">#FF75E1DF</color>
+    <color name="bn_leaf">#FF81C9A4</color>
+    <color name="bn_on_leaf">#FF101114</color>
+    <color name="bn_danger">#FFEF7777</color>
+    <color name="bn_danger_tint">#FF392328</color>
+    <color name="bn_warn_tint">#FF403522</color>
+</resources>

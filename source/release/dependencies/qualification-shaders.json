@@ -1,0 +1,43 @@
+{
+  "execution": "ARM64 Android Bionic under QEMU user mode",
+  "frozen_and_rebuilt_outputs_compared": true,
+  "cases": [
+    {
+      "name": "query_only",
+      "spirv_sha256": "117f0ef88fcff8aa399a559d92dac675c42356773613145bea4f3f5cbc1ec7df",
+      "result_metadata_sha256": "ff9505d89c37fd37e4c7bae860cccf7e9e1a53b8d6260e2aa2c7cd92ae22e653"
+    },
+    {
+      "name": "query_sample_3d",
+      "spirv_sha256": "a025fafa11be7b350b22564a40d3426f0b800bec6ead3c8598bceb5e90ae5bdb",
+      "result_metadata_sha256": "c018aa03ad9b192dd24800d267312b2cd0c0ed21bbaab7b794b33fc166f52740"
+    },
+    {
+      "name": "query_sample_array",
+      "spirv_sha256": "2000a96bdea611734bed137c65fbe8ead5c08a2880e79c3a72496f4a5e3252a9",
+      "result_metadata_sha256": "62051ba0ffd8815a0b37b7f872563422b0d18e409bdfba85965ef5fe70d4e7f2"
+    },
+    {
+      "name": "query_sample_cube",
+      "spirv_sha256": "dfeb4118de402e3ad4fbf44034fb689053e9c817b78133980ada22645e2cf20a",
+      "result_metadata_sha256": "8af55eff04b41f248cae37d50bf9562ff75198042c59a606886e23a8b7486f1e"
+    },
+    {
+      "name": "atomic_2d",
+      "spirv_sha256": "0cae78dfd8d08273f5f4090231127d681a1d7a5f9997deeeff4e20ab3879b65d",
+      "result_metadata_sha256": "e52a0340941f70c59906d1d4ee4deb292600d8a87040703ebc7360eff30ef865"
+    },
+    {
+      "name": "atomic_array",
+      "spirv_sha256": "eb58c5f3edfba58b1bdaa0b9c41d31b1def1d3e2504b84efb7b928e846d9f181",
+      "result_metadata_sha256": "c22d58d2a7c9a5f503a8acf775b4d143228a9ee9f5b7abe70129e5b10b0b1404"
+    },
+    {
+      "name": "atomic_return",
+      "spirv_sha256": "75365d7c73b007ecf8021f24f6bc96d08f5729d88db9a45a7da0d68151801b9c",
+      "result_metadata_sha256": "8d31b477b99b4091af70422f102fde8a9ba62d25fadfe81f724525ed74bb3d04"
+    }
+  ],
+  "no_debug_texture_probe_status": 1,
+  "no_debug_texture_probe_parity": true
+}

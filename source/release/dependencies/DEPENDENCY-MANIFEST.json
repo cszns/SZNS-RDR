@@ -1,0 +1,217 @@
+{
+  "frozen_apk": {
+    "file": "SZNS-RDR-0.1.0-preview-r2.apk",
+    "sha256": "44f6fdeed0853be571020331c72966b03dddc918ae1cb335a4f665db03c4d222"
+  },
+  "cpython": {
+    "bzip2-1.0.8-3": {
+      "source": "sources/cpython-android-upstream/bzip2-1.0.8.tar.gz",
+      "upstream_url": "https://sourceware.org/pub/bzip2/bzip2-1.0.8.tar.gz",
+      "sha256": "ab5a03176ee106d3f0fa90e381da478ddae405918153cca248e682cd0c4a2269",
+      "recipe": "sources/android-dependencies/bzip2-1.0.8-3.tar.gz",
+      "recipe_sha256": "202561eddb9c41da54071b86d572fefb27474aeb28c73e63ae5aad60c8f845d7",
+      "recipe_patches_applied_to_scratch_source": [
+        "symlink.patch"
+      ]
+    },
+    "libffi-3.4.4-3": {
+      "source": "sources/cpython-android-upstream/libffi-3.4.4.tar.gz",
+      "upstream_url": "https://github.com/libffi/libffi/releases/download/v3.4.4/libffi-3.4.4.tar.gz",
+      "sha256": "d66c56ad259a82cf2a9dfc408b32bf5da52371500b84745f7fb8b645712df676",
+      "recipe": "sources/android-dependencies/libffi-3.4.4-3.tar.gz",
+      "recipe_sha256": "52b8cb328a268c9886ee88e6d6aa8fb83988baa2af089848a0de3bb5a696e15b",
+      "recipe_patches_applied_to_scratch_source": [
+        "long_double.patch",
+        "open_temp_exec_file.patch"
+      ]
+    },
+    "openssl-3.5.7-0": {
+      "source": "sources/cpython-android-upstream/openssl-3.5.7.tar.gz",
+      "upstream_url": "https://github.com/openssl/openssl/releases/download/openssl-3.5.7/openssl-3.5.7.tar.gz",
+      "sha256": "a8c0d28a529ca480f9f36cf5792e2cd21984552a3c8e4aa11a24aa31aeac98e8",
+      "recipe": "sources/android-dependencies/openssl-3.5.7-0.tar.gz",
+      "recipe_sha256": "8f6236d22e4dc2e2c0392088c3a066f2ff12cf6ebaf8cf5a17efb27ea761bb37",
+      "recipe_patches_applied_to_scratch_source": [
+        "at_secure.patch",
+        "configuration.patch",
+        "soname-3.patch"
+      ]
+    },
+    "sqlite-3.50.4-0": {
+      "source": "sources/cpython-android-upstream/sqlite-autoconf-3500400.tar.gz",
+      "upstream_url": "https://www.sqlite.org/2025/sqlite-autoconf-3500400.tar.gz",
+      "sha256": "a3db587a1b92ee5ddac2f66b3edb41b26f9c867275782d46c3a088977d6a5b18",
+      "recipe": "sources/android-dependencies/sqlite-3.50.4-0.tar.gz",
+      "recipe_sha256": "97d2f4353ef35d54c1b7c140000aa8e5fd13f178475572bbe0fc87164da0319c",
+      "recipe_patches_applied_to_scratch_source": [
+        "soname.patch"
+      ],
+      "preferred_source": {
+        "file": "sources/cpython-android-upstream/sqlite-src-3500400.zip",
+        "sha256": "b7b4dc060f36053902fb65b344bbbed592e64b2291a26ac06fe77eec097850e9",
+        "url": "https://www.sqlite.org/2025/sqlite-src-3500400.zip"
+      }
+    },
+    "xz-5.4.6-1": {
+      "source": "sources/cpython-android-upstream/xz-5.4.6.tar.gz",
+      "upstream_url": "https://github.com/tukaani-project/xz/releases/download/v5.4.6/xz-5.4.6.tar.gz",
+      "sha256": "aeba3e03bf8140ddedf62a0a367158340520f6b384f75ca6045ccc6c0d43fd5c",
+      "recipe": "sources/android-dependencies/xz-5.4.6-1.tar.gz",
+      "recipe_sha256": "705ad282a78f03ed6a930d9b430cdec3ab27a94cfea10081ee190fe86abbc51b",
+      "recipe_patches_applied_to_scratch_source": []
+    },
+    "zstd-1.5.7-2": {
+      "source": "sources/cpython-android-upstream/zstd-1.5.7.tar.gz",
+      "upstream_url": "https://github.com/facebook/zstd/releases/download/v1.5.7/zstd-1.5.7.tar.gz",
+      "sha256": "eb33e51f49a15e023950cd7825ca74a4a2b43db8354825ac24fc1b7ee09e6fa3",
+      "recipe": "sources/android-dependencies/zstd-1.5.7-2.tar.gz",
+      "recipe_sha256": "13f93fa8635392229074052d223cc8dd9a07f159966af2c49c825bba47233e15",
+      "recipe_patches_applied_to_scratch_source": []
+    }
+  },
+  "managed_sources": {
+    "Gommon 2.8.1.2": {
+      "upstream_url": "https://codeload.github.com/GreemDev/Gommon/tar.gz/222084874ac473e02f27faeb10e540f926702976",
+      "upstream_sha256": "36af029a56b9c8033641d2e2733336303defe4c0bc410f2b7fd4270dff2a78ee",
+      "commit": "222084874ac473e02f27faeb10e540f926702976",
+      "source": "sources/managed/gommon-222084874ac4-source.tar.gz",
+      "sha256": "b2082f6c6d7b928fa2b5f9ef6ad0ff1a76422676cfe481de81c8f4a5d8315b3b",
+      "excluded_binary_and_test_key_files": []
+    },
+    "Humanizer 3.0.10": {
+      "upstream_url": "https://codeload.github.com/Humanizr/Humanizer/tar.gz/90f0cb1d7427635f38b46350bb1dc5fca2164f2d",
+      "upstream_sha256": "9ed5ba762a1a9bc0d37cfba8e37ef4f4d0d3498a575fdcf064151cb38d9668c7",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d",
+      "source": "sources/managed/humanizer-90f0cb1d7427-source.tar.gz",
+      "sha256": "9a21b969d531671db1868e990f71575ae15cab12b10f751f53b1fd7bb3f221d4",
+      "excluded_binary_and_test_key_files": []
+    },
+    "RecyclableMemoryStream 3.0.1": {
+      "upstream_url": "https://codeload.github.com/Microsoft/Microsoft.IO.RecyclableMemoryStream/tar.gz/e29a28387da9018fa9605a1dcb3f7a0435aa9974",
+      "upstream_sha256": "ac52b2b92fa1104cee48d31112b210159ce1ce41d31588b496371f7dba47e5c2",
+      "commit": "e29a28387da9018fa9605a1dcb3f7a0435aa9974",
+      "source": "sources/managed/recyclablememorystream-e29a28387da9-source.tar.gz",
+      "sha256": "27d8dfe925039035829749ebccef7f0d7f43e8bd50b333afd1d36d82603ea22d",
+      "excluded_binary_and_test_key_files": []
+    },
+    "System.CodeDom 4.4.0": {
+      "upstream_url": "https://codeload.github.com/dotnet/corefx/tar.gz/8321c729934c0f8be754953439b88e6e1c120c24",
+      "upstream_sha256": "f5ebd955cac6ff630689bf6cee2f2c2ffe30b1c7b22c4106d12bb3982abc6c69",
+      "commit": "8321c729934c0f8be754953439b88e6e1c120c24",
+      "source": "sources/managed/corefx-8321c729934c-source.tar.gz",
+      "sha256": "f30721d5f04ec7301b78f0d29eaa283880ac03af62c053426813c46fa890ea67",
+      "excluded_binary_and_test_key_files": [
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/Common/tests/Data/TinyAssembly.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/Native/pkg/_.pdb",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Data.SqlClient/tests/Tools/TDS/TDS.Servers/TdsServerCertificate.pfx",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Diagnostics.FileVersionInfo/tests/System.Diagnostics.FileVersionInfo.Tests/NativeConsoleApp.exe",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Diagnostics.FileVersionInfo/tests/System.Diagnostics.FileVersionInfo.Tests/NativeLibrary.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Diagnostics.FileVersionInfo/tests/System.Diagnostics.FileVersionInfo.Tests/SecondNativeLibrary.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Interop/IndexerWithByRefParam.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Interop/Interop.Mock01.Impl.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Interop/Interop.Mock01.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Misc/CPPClassLibrary2.obj",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Misc/Debug.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Misc/Deterministic.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Misc/EmptyType.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Misc/Members.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Misc/Signed.exe",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Namespace/NamespaceForwardedCS.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/Namespace/NamespaceTests.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/NetModule/AppCS.exe",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/PortablePdbs/Documents.Embedded.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/PortablePdbs/Documents.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Reflection.Metadata/tests/Resources/PortablePdbs/Documents.pdb",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Runtime.Loader/tests/System.Runtime.Loader.Test.Assembly.dll",
+        "corefx-8321c729934c0f8be754953439b88e6e1c120c24/src/System.Runtime/tests/TestModule/System.Reflection.TestModule.dll"
+      ]
+    },
+    "MsgPack.Cli 1.0.1": {
+      "upstream_url": "https://github.com/msgpack/msgpack-cli/tree/e1b574a0814e4cd8e2f18de04223e46e4f47ea75",
+      "previous_collection_sha256": "cb4ebd97476fe2927a93a11965ebc5d7aaa73da1d69489d69ae86be894bcffc1",
+      "source": "sources/managed/msgpack-cli-1.0.1-source.tar.gz",
+      "sha256": "8ab38a8c94e056a10d8d76bf56d17a0c68bf2950f6aea557eb65a601c0fd10b8",
+      "excluded_binary_and_test_key_files": [
+        "msgpack-cli-1.0.1/.nuget/NuGet.exe",
+        "msgpack-cli-1.0.1/test/MsgPack.UnitTest.BclExtensions.WinRT/MsgPack.UnitTest.BclExtensions.WinRT_TemporaryKey.pfx",
+        "msgpack-cli-1.0.1/test/MsgPack.UnitTest.Uwp.Aot/MsgPack.UnitTest.Uwp.Aot_TemporaryKey.pfx",
+        "msgpack-cli-1.0.1/test/MsgPack.UnitTest.Uwp/MsgPack.UnitTest.Uwp_TemporaryKey.pfx",
+        "msgpack-cli-1.0.1/test/MsgPack.UnitTest.WinRT/MsgPack.UnitTest.WinRT_TemporaryKey.pfx",
+        "msgpack-cli-1.0.1/tools/mpu/bin/net35/mpu.exe"
+      ]
+    }
+  },
+  "nativeaot": {
+    "translator_sha256": "8a850418b98e8aaf4e3c6695f7b451d73349773d1cd5a67394e5b75eae3189fd",
+    "apk_translator_matches_qualified_stage": true,
+    "embedded_ilc": "10.0.15-servicing.26529.108+8e0f8ed2312954727f8919d7d1c2f78b483b4ee7",
+    "vmr_source_manifest_url": "https://raw.githubusercontent.com/dotnet/dotnet/8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/source-manifest.json",
+    "runtime_repository_revision": "a3788b71495457354b64ca8040b6ded5ff6ca4f9",
+    "runtime_package_exact_restore_verified": false,
+    "vmr_runtime_subtree": "sources/managed/dotnet-runtime-vmr-8e0f8ed23129-source.tar.gz",
+    "vmr_runtime_subtree_sha256": "037f967cc26d98c5a830a8174e96e5d407f43c58ac4410a4cb95c47d4911f255",
+    "vmr_runtime_subtree_unfiltered_sha256": "d51ac118fe04b4b5dd7c3da211cfce9a5fa046ca8baca89fb89d856702719d0d",
+    "vmr_archive_url": "https://codeload.github.com/dotnet/dotnet/tar.gz/8e0f8ed2312954727f8919d7d1c2f78b483b4ee7",
+    "excluded_binary_and_test_key_files": [
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/coreclr/.nuget/_.pdb",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/installer/pkg/_.pdb",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/Common/tests/Data/TinyAssembly.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Diagnostics.FileVersionInfo/tests/System.Diagnostics.FileVersionInfo.Tests/NativeConsoleApp.exe",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Diagnostics.FileVersionInfo/tests/System.Diagnostics.FileVersionInfo.Tests/NativeLibrary.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Diagnostics.FileVersionInfo/tests/System.Diagnostics.FileVersionInfo.Tests/SecondNativeLibrary.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Private.Xml/tests/Xslt/TestFiles/TestData/xsltc/baseline/pft8.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Private.Xml/tests/Xslt/TestFiles/TestData/xsltc/baseline/sft36.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Interop/IndexerWithByRefParam.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Interop/Interop.Mock01.Impl.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Interop/Interop.Mock01.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Interop/OtherAccessors.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Misc/CPPClassLibrary2.obj",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Misc/Debug.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Misc/Deterministic.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Misc/EmptyType.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Misc/Members.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Misc/SatelliteAssembly.resources.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Misc/Signed.exe",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Namespace/NamespaceForwardedCS.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/Namespace/NamespaceTests.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/NetModule/AppCS.exe",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/PortablePdbs/Documents.Embedded.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/PortablePdbs/Documents.dll",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/libraries/System.Reflection.Metadata/tests/Resources/PortablePdbs/Documents.pdb",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/mono/wasm/testassets/native-libs/native-lib.o",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/mono/wasm/testassets/native-libs/variadic.o",
+      "dotnet-8e0f8ed2312954727f8919d7d1c2f78b483b4ee7/src/runtime/src/tests/FunctionalTests/Android/Device_Emulator/gRPC/grpc-dotnet/testassets/Certs/InteropTests/server1.pfx"
+    ],
+    "cached_package_inventory": "nativeaot-cached-packages.json",
+    "byte_identical_rebuild_restore": {
+      "receipt": "nativeaot-rebuild-restore.json",
+      "sha256": "4a3777ead246fb30ce2f481d2ad08d3590bb070079beae0972aa8ab034f4086a",
+      "qualification": "Restored and compiled a byte-identical translator from the packaged application source.",
+      "historical_restore_record_recovered": false
+    }
+  },
+  "sanitized_pgo": {
+    "path": "build-inputs/rdr.profdata",
+    "sha256": "98683fb012388fec72d2312798321c21406435022c98994f0773e5baa296898c"
+  },
+  "spirv_sources": {
+    "SPIRV-Tools-v2026.4.tar.gz": {
+      "commit": "ef96ed763b43b59b33b31b362f09a02b729fa1c9",
+      "byte_matched_tracked_files": 1752,
+      "sha256": "641b59b95b3bd782dd8f37849d181320afc9f99b4ffe2707fd53a2f212032781"
+    },
+    "SPIRV-Headers-1.4.363.0.tar.gz": {
+      "commit": "496543121ce6419f23d6fa5d7194ba66c36212d2",
+      "byte_matched_tracked_files": 121,
+      "sha256": "1e45a6c9d06a02aee196528141b2e141193b0350c7f9d96621b734ae02429582"
+    }
+  },
+  "native_stage_qualification": {
+    "record": "qualification-native-stage.json",
+    "sha256": "c17d3d1b8b4f4f95df20c0746c16f8628f3ffe9049e165605cb8806e3fa564ed"
+  },
+  "shader_translation_qualification": {
+    "record": "qualification-shaders.json",
+    "sha256": "7768402f19a6f29434a155857e31b14f2daa6747dbde961613137ce8073e4a17"
+  }
+}

@@ -1,0 +1,46 @@
+{
+  "sdk": "10.0.115",
+  "target_rid": "linux-bionic-arm64",
+  "translator_sha256": "8a850418b98e8aaf4e3c6695f7b451d73349773d1cd5a67394e5b75eae3189fd",
+  "byte_identical_frozen_translator_rebuild": true,
+  "compiled_source_tree_fingerprint": "db3be35443d80392",
+  "toolchain_packages_in_successful_rebuild": [
+    {
+      "id": "microsoft.dotnet.ilcompiler",
+      "version": "10.0.15",
+      "sha256": "89ad306d7b5cadca473567184f65170c463a25b6ec9dfcec7a0a2f95c8d562a1",
+      "original_frozen_restore_record": false,
+      "present_in_rebuild_ilc_response_inputs": false,
+      "source_repository": "https://github.com/dotnet/dotnet",
+      "source_commit": "8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+    },
+    {
+      "id": "microsoft.net.illink.tasks",
+      "version": "10.0.15",
+      "sha256": "ca9ea79cd86281bcdcf61a75e829ef0caefb8866cea44c94191076537b0f4f26",
+      "original_frozen_restore_record": false,
+      "present_in_rebuild_ilc_response_inputs": false,
+      "source_repository": "https://github.com/dotnet/dotnet",
+      "source_commit": "8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+    },
+    {
+      "id": "microsoft.netcore.app.runtime.nativeaot.linux-bionic-arm64",
+      "version": "10.0.15",
+      "sha256": "481d15e416b6c04fcf0def0477f49d7e1c71332f21bbdf59eabde12e78e37ba1",
+      "original_frozen_restore_record": false,
+      "present_in_rebuild_ilc_response_inputs": true,
+      "source_repository": "https://github.com/dotnet/dotnet",
+      "source_commit": "8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+    },
+    {
+      "id": "runtime.linux-x64.microsoft.dotnet.ilcompiler",
+      "version": "10.0.15",
+      "sha256": "f6ebba312988b43aae8755fd4d85cda9e11fac5e92bca9e08cf0dd2b9236f505",
+      "original_frozen_restore_record": false,
+      "present_in_rebuild_ilc_response_inputs": false,
+      "source_repository": "https://github.com/dotnet/dotnet",
+      "source_commit": "8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+    }
+  ],
+  "scope": "Rebuild restore and compiler response evidence. Original restore file did not survive."
+}

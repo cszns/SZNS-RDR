@@ -1,0 +1,113 @@
+{
+  "stage_libraries_verified_in_gradle_apk": [
+    {
+      "component": "libdmsh_xlate.so",
+      "frozen_sha256": "8a850418b98e8aaf4e3c6695f7b451d73349773d1cd5a67394e5b75eae3189fd",
+      "rebuilt_sha256": "8a850418b98e8aaf4e3c6695f7b451d73349773d1cd5a67394e5b75eae3189fd",
+      "identical": true,
+      "different_elf_sections": [],
+      "exported_symbols_match": true,
+      "dynamic_dependencies_match": true,
+      "exports_added": [],
+      "exports_removed": [],
+      "needed_added": [],
+      "needed_removed": [],
+      "matches_stage_bytes_before_android_strip": true
+    },
+    {
+      "component": "libSPIRV-Tools-shared.so",
+      "frozen_sha256": "b63403d23624217f713c47fffbd85aaff3113f257646f34b4aa8a6604c6af7d0",
+      "rebuilt_sha256": "057d99686ccf1febc7ad37a8c4a64bc028e9fbc8a66639911f694e65c66eb63b",
+      "identical": false,
+      "different_elf_sections": [
+        ".note.gnu.build-id"
+      ],
+      "exported_symbols_match": true,
+      "dynamic_dependencies_match": true,
+      "exports_added": [],
+      "exports_removed": [],
+      "needed_added": [],
+      "needed_removed": [],
+      "matches_stage_bytes_before_android_strip": true
+    },
+    {
+      "component": "libcra.so",
+      "frozen_sha256": "5c3208e480b1549c334a82f276e80d3089f09fa91b53dbb2bcbbca50290cf84e",
+      "rebuilt_sha256": "5c3208e480b1549c334a82f276e80d3089f09fa91b53dbb2bcbbca50290cf84e",
+      "identical": true,
+      "different_elf_sections": [],
+      "exported_symbols_match": true,
+      "dynamic_dependencies_match": true,
+      "exports_added": [],
+      "exports_removed": [],
+      "needed_added": [],
+      "needed_removed": [],
+      "matches_stage_bytes_before_android_strip": false
+    },
+    {
+      "component": "libnxpack.so",
+      "frozen_sha256": "d8aee7f0d48616bc02518cb1b85edd45f8c787b08fce03ebe8ebeff3311331ca",
+      "rebuilt_sha256": "d8aee7f0d48616bc02518cb1b85edd45f8c787b08fce03ebe8ebeff3311331ca",
+      "identical": true,
+      "different_elf_sections": [],
+      "exported_symbols_match": true,
+      "dynamic_dependencies_match": true,
+      "exports_added": [],
+      "exports_removed": [],
+      "needed_added": [],
+      "needed_removed": [],
+      "matches_stage_bytes_before_android_strip": false
+    },
+    {
+      "component": "libpython3.14.so",
+      "frozen_sha256": "45ebdbf5a70a63c87d1d4aab2c82fdf20f9bc7035dee53a77c4f74ffd9e38008",
+      "rebuilt_sha256": "d08d7e8b1b929197918007876b3f806bb6eee8617a603f6a20e2b1a7a0ce43d5",
+      "identical": false,
+      "different_elf_sections": [
+        ".dynamic",
+        ".dynsym",
+        ".eh_frame",
+        ".eh_frame_hdr",
+        ".got.plt",
+        ".note.gnu.build-id",
+        ".plt",
+        ".rela.dyn",
+        ".rela.plt",
+        ".rodata",
+        ".text"
+      ],
+      "exported_symbols_match": true,
+      "dynamic_dependencies_match": true,
+      "exports_added": [],
+      "exports_removed": [],
+      "needed_added": [],
+      "needed_removed": [],
+      "matches_stage_bytes_before_android_strip": true
+    },
+    {
+      "component": "libzbicdec.so",
+      "frozen_sha256": "fa7cb470748b8f50c3fd0c1588fa00c8a1de5161186177a8a999eb92230974b1",
+      "rebuilt_sha256": "fa7cb470748b8f50c3fd0c1588fa00c8a1de5161186177a8a999eb92230974b1",
+      "identical": true,
+      "different_elf_sections": [],
+      "exported_symbols_match": true,
+      "dynamic_dependencies_match": true,
+      "exports_added": [],
+      "exports_removed": [],
+      "needed_added": [],
+      "needed_removed": [],
+      "matches_stage_bytes_before_android_strip": false
+    }
+  ],
+  "identical_tool_archive_members": 839,
+  "python_archive_comparison": {
+    "identical_pure_python_files": 598,
+    "changed_pure_python_files": [
+      "lib/python3.14/_sysconfigdata__android_aarch64-linux-android.py"
+    ],
+    "extension_modules_missing": [],
+    "extension_modules_added": [],
+    "python_entries_only_in_frozen": [],
+    "python_entries_only_in_rebuilt": []
+  }
+}

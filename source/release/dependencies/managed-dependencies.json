@@ -1,0 +1,745 @@
+[
+  {
+    "package": "Gommon",
+    "version": "2.8.1.2",
+    "license": null,
+    "license_type": null,
+    "license_url": null,
+    "copyright": null,
+    "repository": {
+      "type": "Git",
+      "url": "https://github.com/GreemDev/Gommon",
+      "commit": "222084874ac473e02f27faeb10e540f926702976"
+    }
+  },
+  {
+    "package": "Humanizer.Core.af",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": null
+  },
+  {
+    "package": "Humanizer.Core.ar",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.az",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.bg",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.bn",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.ca",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.cs",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.da",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.de",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.el",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.es",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.fa",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.fi",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.fil",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.fr",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.he",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.hr",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.hu",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.hy",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.id",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.is",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.it",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.ja",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.ko",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": null
+  },
+  {
+    "package": "Humanizer.Core.ku",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.lb",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.lt",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.lv",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.ms",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": null
+  },
+  {
+    "package": "Humanizer.Core.mt",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.nb",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.nl",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.pl",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.pt-BR",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.pt",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.ro",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.ru",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.sk",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.sl",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.sr-Latn",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.sr",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.sv",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.th",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": null
+  },
+  {
+    "package": "Humanizer.Core.tr",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.uk",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.uz-Cyrl-UZ",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.uz-Latn-UZ",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.vi",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.zh-CN",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.zh-Hans",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core.zh-Hant",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer.Core",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Humanizer",
+    "version": "3.0.10",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "Copyright (c) .NET Foundation and Contributors",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Humanizr/Humanizer",
+      "commit": "90f0cb1d7427635f38b46350bb1dc5fca2164f2d"
+    }
+  },
+  {
+    "package": "Microsoft.DotNet.ILCompiler",
+    "version": "10.0.15",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "\u00a9 Microsoft Corporation. All rights reserved.",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/dotnet/dotnet",
+      "commit": "8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+    }
+  },
+  {
+    "package": "Microsoft.IO.RecyclableMemoryStream",
+    "version": "3.0.1",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "\u00a9 Microsoft Corporation. All rights reserved.",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/Microsoft/Microsoft.IO.RecyclableMemoryStream",
+      "commit": "e29a28387da9018fa9605a1dcb3f7a0435aa9974"
+    }
+  },
+  {
+    "package": "Microsoft.NET.ILLink.Tasks",
+    "version": "10.0.15",
+    "license": "MIT",
+    "license_type": "expression",
+    "license_url": "https://licenses.nuget.org/MIT",
+    "copyright": "\u00a9 Microsoft Corporation. All rights reserved.",
+    "repository": {
+      "type": "git",
+      "url": "https://github.com/dotnet/dotnet",
+      "commit": "8e0f8ed2312954727f8919d7d1c2f78b483b4ee7"
+    }
+  },
+  {
+    "package": "MsgPack.Cli",
+    "version": "1.0.1",
+    "license": null,
+    "license_type": null,
+    "license_url": "http://www.apache.org/licenses/LICENSE-2.0",
+    "copyright": "Copyright 2010-2016 FUJIWARA, Yusuke, all rights reserved.",
+    "repository": null
+  },
+  {
+    "package": "System.CodeDom",
+    "version": "4.4.0",
+    "license": null,
+    "license_type": null,
+    "license_url": "https://github.com/dotnet/corefx/blob/master/LICENSE.TXT",
+    "copyright": "\u00a9 Microsoft Corporation.  All rights reserved.",
+    "repository": null
+  }
+]

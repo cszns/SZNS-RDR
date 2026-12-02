@@ -54,3 +54,23 @@ SZNS RDR is an independent project and is not affiliated
 with Rockstar Games, Take-Two Interactive or Nintendo.
 
 [Return to README](README.md)
+
+## Recommended GPU driver
+
+For compatible Snapdragon / Adreno devices, our tested
+driver configuration is:
+
+**Mesa Turnip v27.0.0 (2026-11-22-r3)**
+
+- [Original driver release](https://github.com/The412Banner/Banners-Turnip/releases/tag/v27.0.0-20261122-r3)
+- [Download tested driver ZIP](https://github.com/The412Banner/Banners-Turnip/releases/download/v27.0.0-20261122-r3/Turnip-v27.0.0-20261122-r3.zip)
+
+Import the ZIP using the application's GPU driver manager.
+
+Testing primarily used the Lenovo Legion Tab Gen 3,
+Snapdragon 8 Gen 3 and Adreno 750.
+
+This recommendation does not apply to Mali or Xclipse GPUs.
+Other devices may require different compatible drivers.
+
+The driver is not bundled with SZNS RDR.
