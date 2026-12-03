@@ -31,6 +31,8 @@ Thermal Savings mode is designed to improve efficiency
 without bypassing the device's existing thermal
 protection mechanisms.
 
+Please fully close and relaunch SZNS RDR after changing Thermal Savings so that the CPU scheduling policy is applied from startup.
+
 Temperatures will naturally vary depending on the
 device, ambient conditions, charging behaviour
 and performance settings.

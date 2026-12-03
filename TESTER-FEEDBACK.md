@@ -22,6 +22,8 @@ feedback through GitHub Issues.
 - Game version:
 - Resolution:
 - Thermal Savings:
+- Application restarted after changing Thermal Savings:
+- Charging or USB connected during gameplay:
 - Frame generation:
 - Device performance mode:
 

@@ -5,8 +5,8 @@
 - Android 13 or newer
 - ARM64 device with compatible Vulkan support
 - Sufficient free storage for game preparation
-- Your own legally obtained Red Dead Redemption base game
-- Game update 1.0.4
+- Your own legally obtained Nintendo Switch copy of Red Dead Redemption (base game NSP)
+- Nintendo Switch game update 1.0.4 (NSP)
 - Your own keys and compatible firmware
 
 ## Getting started
@@ -27,6 +27,8 @@ Initial game preparation may take some time.
 - Frame generation: Off
 - GPU driver: Compatible with your device
 - Device performance mode: On, where available
+
+**Important:** After changing the Thermal Savings setting, save your progress, fully close SZNS RDR and relaunch the application before continuing gameplay.
 
 These are starting recommendations based primarily on
 Snapdragon 8 Gen 3 testing.

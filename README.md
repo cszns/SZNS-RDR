@@ -17,9 +17,13 @@ The main focus was to achieve sustainable native 60 FPS performance in Red Dead 
 - On-device game preparation
 - Touchscreen and controller support
 
+**Note:** After enabling or disabling Thermal Savings, please fully close and relaunch SZNS RDR to ensure the efficiency settings are applied from startup.
+
 Development and testing have primarily taken place on the Snapdragon 8 Gen 3, with some encouraging preliminary results on other hardware.
 
 It's just an early preview and I'd love to see how it performs on different devices. Any feedback regarding performance, temperatures, compatibility or general gameplay would be greatly appreciated.
+
+SZNS RDR requires your own legally obtained Nintendo Switch copy of Red Dead Redemption, including the base game and version 1.0.4 update (NSP files).
 
 No game files, keys, proprietary firmware or proprietary DLLs are included. Users must provide their own legally obtained files.
 
